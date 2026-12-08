@@ -39,7 +39,7 @@ class AppDetailsViewModel @Inject constructor(
                 )
             } catch (e: CancellationException) {
                 throw e
-            } catch (e: Exception) { // добавить обработку CancellationException
+            } catch (e: Exception) {
                 _screenState.value =
                     AppDetailsScreenState.Error(e.message ?: "Не удалось загрузить приложение")
             }
